@@ -21,14 +21,14 @@ A number here that the census does not have is a suite nobody has vendored yet, 
 
 ## The run
 
-* **Taken** — 2026-12-16 09:48 UTC
+* **Taken** — 2026-12-16 20:20 UTC
 * **Jint** — [`79884a6208ea`](https://github.com/sebastienros/jint/commit/79884a6208ea8351be9f80a35bf2d2cc5beb0edf)
 * **web-platform-tests** — [`6c7127bdd9f2`](https://github.com/web-platform-tests/wpt/commit/6c7127bdd9f2cc6a3668fd9791757843e09d5a9e)
-* **Wall time** — 93 min
-* **Workflow run** — [log and `wptreport.json`](https://github.com/ehtick/jint/actions/runs/49683478327)
+* **Wall time** — 90 min
+* **Workflow run** — [log and `wptreport.json`](https://github.com/ehtick/jint/actions/runs/49832678906)
 * **Product** — `jint_browser`
 
-**145516 of 153904 subtests pass** (94.5%), over 3316 files.
+**145509 of 153906 subtests pass** (94.5%), over 3316 files.
 
 ## By suite
 
@@ -37,14 +37,14 @@ A number here that the census does not have is a suite nobody has vendored yet, 
 | FileAPI | 110 | 89 | 2 | 12 | 7 | 1462 | 1325 | 124 | 13 | 90.6% |
 | custom-elements | 187 | 149 | 26 | 7 | 5 | 3827 | 3045 | 780 | 2 | 79.6% |
 | dom | 701 | 509 | 10 | 71 | 111 | 62909 | 61113 | 1188 | 608 | 97.1% |
-| fetch/api | 502 | 294 | 89 | 7 | 112 | 4091 | 3801 | 283 | 7 | 92.9% |
+| fetch/api | 502 | 294 | 89 | 7 | 112 | 4091 | 3795 | 289 | 7 | 92.8% |
 | html/browsers/history | 136 | 96 | 6 | 32 | 2 | 377 | 98 | 214 | 65 | 26.0% |
 | html/dom | 246 | 214 | 6 | 20 | 6 | 61305 | 59341 | 1923 | 41 | 96.8% |
-| html/semantics/scripting-1 | 577 | 515 | 11 | 45 | 6 | 3464 | 2103 | 1317 | 44 | 60.7% |
+| html/semantics/scripting-1 | 577 | 515 | 11 | 45 | 6 | 3466 | 2102 | 1317 | 47 | 60.6% |
 | html/webappapis | 353 | 290 | 7 | 37 | 19 | 3257 | 2420 | 736 | 101 | 74.3% |
 | url | 77 | 70 | 0 | 7 | 0 | 11036 | 10629 | 398 | 9 | 96.3% |
-| xhr | 427 | 379 | 33 | 14 | 1 | 2176 | 1641 | 418 | 117 | 75.4% |
-| **total** | 3316 | 2605 | 190 | 252 | 269 | 153904 | 145516 | 7381 | 1007 | 94.5% |
+| xhr | 427 | 379 | 33 | 14 | 1 | 2176 | 1641 | 419 | 116 | 75.4% |
+| **total** | 3316 | 2605 | 190 | 252 | 269 | 153906 | 145509 | 7388 | 1009 | 94.5% |
 
 ## By what the case is
 
@@ -55,10 +55,10 @@ that the totals above cannot be read as a verdict on the engine's DOM.
 
 | Case | Files | OK | Error | Timeout | Skip | Subtests | Pass | Fail | Other | Pass rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dedicated worker | 346 | 281 | 60 | 2 | 3 | 6745 | 5909 | 806 | 30 | 87.6% |
-| document | 2279 | 1815 | 76 | 230 | 158 | 132881 | 126923 | 5046 | 912 | 95.5% |
+| dedicated worker | 346 | 281 | 60 | 2 | 3 | 6745 | 5908 | 807 | 30 | 87.6% |
+| document | 2279 | 1815 | 76 | 230 | 158 | 132883 | 126922 | 5047 | 914 | 95.5% |
 | service worker | 100 | 0 | 0 | 0 | 100 | 0 | 0 | 0 | 0 | — |
-| shared worker | 122 | 101 | 19 | 0 | 2 | 1816 | 1599 | 217 | 0 | 88.1% |
-| window (generated) | 469 | 408 | 35 | 20 | 6 | 12462 | 11085 | 1312 | 65 | 89.0% |
-| **total** | 3316 | 2605 | 190 | 252 | 269 | 153904 | 145516 | 7381 | 1007 | 94.5% |
+| shared worker | 122 | 101 | 19 | 0 | 2 | 1816 | 1597 | 219 | 0 | 87.9% |
+| window (generated) | 469 | 408 | 35 | 20 | 6 | 12462 | 11082 | 1315 | 65 | 88.9% |
+| **total** | 3316 | 2605 | 190 | 252 | 269 | 153906 | 145509 | 7388 | 1009 | 94.5% |
 
